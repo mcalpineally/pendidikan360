@@ -22,6 +22,8 @@ Artikel ini menerangkan maksud setiap tahap dengan bahasa mudah, kenapa TP3 dian
 
 > **Baru mengenali PBD?** Baca dahulu [Maksud PBD: Apa itu Pentaksiran Bilik Darjah](/apa-itu-pbd/).
 
+> ✍️ **Sedang menulis laporan PBD akhir tahun?** Lihat [36 contoh ulasan PBD mengikut TP1 hingga TP6](/contoh-ulasan-pbd/), lengkap dengan formula menulis ulasan dan contoh dalam Bahasa Inggeris.
+
 ## TP1 hingga TP6 dalam satu jadual
 
 Jadual di bawah meringkaskan deskriptor umum dalam Panduan Pelaksanaan PBD Edisi ke-2 (KPM, 2019), bersama tafsiran ringkas.
