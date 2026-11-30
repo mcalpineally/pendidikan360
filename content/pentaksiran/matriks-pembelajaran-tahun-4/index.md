@@ -1,7 +1,7 @@
 ---
-title: "Matriks Pembelajaran Tahun 4 (MPT4): Gred, Laporan Keputusan dan Cara Ia Digunakan"
+title: "Keputusan Matriks Tahun 4 2026: Tarikh Keluar, Cara Semak dan Maksud Gred A hingga F"
 date: 2026-10-03
-lastmod: 2026-11-18
+lastmod: 2026-11-30
 url: "/matriks-pembelajaran-tahun-4/"
 draft: false
 categories: ["Pentaksiran"]
