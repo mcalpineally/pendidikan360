@@ -3,7 +3,8 @@
      Isi dalam (pilihan) = senarai ciri, satu baris setiap ciri. */ -}}
 {{- $u := .Get "url" -}}
 {{- $k := .Get "kempen" | default .Page.File.ContentBaseName -}}
-{{- $href := printf "%s?utm_source=pendidikan360&utm_medium=artikel&utm_campaign=%s" $u ($k | urlize) -}}
+{{- $sep := cond (strings.Contains $u "?") "&" "?" -}}
+{{- $href := printf "%s%sutm_source=pendidikan360&utm_medium=artikel&utm_campaign=%s" $u $sep ($k | urlize) -}}
 <aside class="p360-produk" aria-label="Produk Pendidikan360">
   {{- with .Get "imej" }}<a class="p360-produk__img" href="{{ $href }}"><img src="{{ . }}" alt="{{ $.Get "tajuk" }}" width="300" height="300" loading="lazy"></a>{{ end }}
   <div class="p360-produk__body">

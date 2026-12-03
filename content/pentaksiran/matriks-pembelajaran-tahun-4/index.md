@@ -1,7 +1,7 @@
 ---
 title: "Keputusan Matriks Tahun 4 2026: Tarikh Keluar, Cara Semak dan Maksud Gred A hingga F"
 date: 2026-10-03
-lastmod: 2026-11-30
+lastmod: 2026-12-03
 url: "/matriks-pembelajaran-tahun-4/"
 draft: false
 categories: ["Pentaksiran"]
@@ -170,6 +170,22 @@ Jadi, ibu bapa **tidak perlu menyemak keputusan di mana-mana portal**. SBPPA ial
 **Tip untuk ibu bapa:** gunakan skrip jawapan yang dikembalikan. Duduk bersama anak, lihat soalan yang salah, dan tanya bagaimana dia mendapat jawapannya. Ini lebih berguna daripada gred semata-mata.
 
 Untuk memahami gred dalam laporan, lihat [skala gred](#skala-gred) di atas, yang sama dengan [gred UASA](/gred-uasa/).
+
+### Anak dapat gred D, E atau F? Mulakan dengan asas
+
+Gred rendah dalam MPT4 biasanya berpunca daripada kemahiran asas yang belum kukuh: membaca dengan lancar, menulis ayat, atau operasi asas Matematik seperti sifir dan bahagi. Selepas berbincang dengan guru kelas, latihan ringkas 10 minit sehari di rumah boleh membantu sepanjang cuti sekolah.
+
+{{< produk url="https://kedai.pendidikan360.my/p/misi-pemulihan-3m-27?r=1796274437151" kempen="matriks-3m" tajuk="Misi Pemulihan 3M" teks="Game latihan membaca, menulis dan mengira untuk anak yang masih lemah dalam asas 3M." harga="Dari RM49" imej="/img/kedai/misi-3m.webp" butang="Lihat Misi 3M" >}}
+6 kategori 3M dan 5 jenis aktiviti interaktif
+3 tahap kesukaran, 8 soalan setiap misi
+Main di telefon, tablet atau komputer
+{{< /produk >}}
+
+{{< produk url="https://kedai.pendidikan360.my/p/math-kids-221?r=1796274437151" kempen="matriks-math-kids" tajuk="Math Kids" teks="8 permainan Matematik untuk mengukuhkan asas Tadika hingga Tahun 3, sesuai jika anak masih lemah dalam sifir, tambah, tolak dan bahagi." harga="RM59" imej="/img/kedai/math-kids.webp" butang="Lihat Math Kids" >}}
+Nombor, tambah, tolak, darab, bahagi, sifir, masa dan wang
+Selaras KSPK dan KSSR, sesi 5 hingga 10 minit
+Dashboard ibu bapa, satu akaun untuk adik-beradik
+{{< /produk >}}
 
 ---
 
