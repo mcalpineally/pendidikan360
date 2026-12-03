@@ -213,6 +213,16 @@ Berintegrasi terus dengan Google ekosistem, sepenuhnya percuma.
 
 ---
 
+## Langkah Seterusnya: Bina Game Sendiri dengan AI
+
+Semua platform di atas memberi templat yang sama kepada setiap guru. Jika anda mahu permainan sendiri yang disesuaikan dengan topik dan tahap murid, AI kini membolehkannya tanpa menulis kod.
+
+{{< produk url="https://kedai.pendidikan360.my/p/modul-game-ai-54?r=1796274437151" kempen="game-ai-wordwall" tajuk="Modul Game AI" teks="Panduan langkah demi langkah membina game pendidikan dengan ChatGPT dan Gemini Canvas, tanpa coding. Termasuk cara menjualnya jika anda mahu." harga="Dari RM49" imej="/img/kedai/modul-game-ai.webp" butang="Lihat Modul Game AI" >}}
+Ebook Bina Game Edu Dengan AI (69 muka surat)
+7 prompt game siap guna untuk 7 subjek
+Guna ChatGPT dan Gemini Canvas, yang ada pelan percuma
+{{< /produk >}}
+
 ## Soalan Lazim (FAQ)
 
 ### Mengapa had Wordwall percuma hanya 3 aktiviti?

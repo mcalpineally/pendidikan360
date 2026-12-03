@@ -134,6 +134,16 @@ Setiap bahan yang dihasilkan AI **mesti disemak guru** sebelum digunakan dalam k
 
 ---
 
+## Langkah Seterusnya: Bina Game Sendiri dengan AI
+
+Prompt di atas menghasilkan bahan bertulis. Langkah seterusnya: guna prompt yang sama untuk membina permainan interaktif yang murid boleh main di telefon atau komputer.
+
+{{< produk url="https://kedai.pendidikan360.my/p/modul-game-ai-54?r=1796274437151" kempen="game-ai-10-prompt-ai" tajuk="Modul Game AI" teks="Panduan langkah demi langkah membina game pendidikan dengan ChatGPT dan Gemini Canvas, tanpa coding. Termasuk cara menjualnya jika anda mahu." harga="Dari RM49" imej="/img/kedai/modul-game-ai.webp" butang="Lihat Modul Game AI" >}}
+Ebook Bina Game Edu Dengan AI (69 muka surat)
+7 prompt game siap guna untuk 7 subjek
+Guna ChatGPT dan Gemini Canvas, yang ada pelan percuma
+{{< /produk >}}
+
 ## Soalan Lazim (FAQ)
 
 ### Berapa lama untuk hasilkan satu set bahan pengajaran menggunakan prompt ini?

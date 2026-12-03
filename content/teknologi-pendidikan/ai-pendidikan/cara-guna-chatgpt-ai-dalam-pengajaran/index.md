@@ -176,6 +176,16 @@ Cuba sekali sahaja minggu ini. Setelah selesa, cuba dua kali minggu hadapan.
 
 ---
 
+## Langkah Seterusnya: Bina Game Sendiri dengan AI
+
+Selain menyediakan bahan bertulis, ChatGPT dan Gemini Canvas juga boleh membina permainan interaktif untuk murid, tanpa menulis kod.
+
+{{< produk url="https://kedai.pendidikan360.my/p/modul-game-ai-54?r=1796274437151" kempen="game-ai-chatgpt-pengajaran" tajuk="Modul Game AI" teks="Panduan langkah demi langkah membina game pendidikan dengan ChatGPT dan Gemini Canvas, tanpa coding. Termasuk cara menjualnya jika anda mahu." harga="Dari RM49" imej="/img/kedai/modul-game-ai.webp" butang="Lihat Modul Game AI" >}}
+Ebook Bina Game Edu Dengan AI (69 muka surat)
+7 prompt game siap guna untuk 7 subjek
+Guna ChatGPT dan Gemini Canvas, yang ada pelan percuma
+{{< /produk >}}
+
 ## Soalan Lazim (FAQ)
 
 ### Adakah ChatGPT percuma untuk guru?
