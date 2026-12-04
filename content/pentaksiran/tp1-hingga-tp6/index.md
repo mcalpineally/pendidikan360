@@ -1,7 +1,7 @@
 ---
 title: "TP1 hingga TP6: Maksud Tahap Penguasaan PBD dan Cara Guru Menentukannya"
 date: 2026-10-06
-lastmod: 2026-11-05
+lastmod: 2026-12-04
 url: "/tp1-hingga-tp6/"
 draft: false
 categories: ["Pentaksiran"]
@@ -146,8 +146,8 @@ TP3 bermaksud murid boleh menggunakan pengetahuan untuk melaksanakan kemahiran a
 **Anak saya dapat TP2. Adakah dia gagal?**
 Tidak. PBD tidak mempunyai "lulus" atau "gagal". TP2 bermaksud anak sudah faham tetapi belum boleh mengaplikasikan kemahiran itu sendiri, jadi dia memerlukan bimbingan tambahan.
 
-**TP6 sama dengan berapa markah?**
-TP tidak ditukar kepada markah. Markah dan gred digunakan dalam UASA, manakala PBD menggunakan TP.
+**TP5 berapa markah? TP6 berapa markah?**
+Tiada. TP1 hingga TP6 **tidak mempunyai markah atau peratus yang setara**, dan KPM tidak menetapkan jadual penukaran. TP menerangkan kualiti penguasaan, contohnya TP5 bermaksud murid boleh mengaplikasikan kemahiran dalam situasi baharu secara konsisten. Markah dan gred hanya digunakan dalam UASA; lihat julatnya dalam [Gred UASA 2026](/gred-uasa/). Jika anda melihat jadual "TP ke markah" di media sosial, ia bukan rujukan rasmi.
 
 **Berapa kali laporan PBD dikeluarkan?**
 Sekurang-kurangnya dua kali setahun, biasanya pada pertengahan dan akhir tahun.

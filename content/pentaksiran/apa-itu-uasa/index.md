@@ -1,7 +1,7 @@
 ---
 title: "Maksud UASA (Ujian Akhir Sesi Akademik): Apa itu UASA, Tarikh 2026 dan Beza dengan PBD"
 date: 2026-10-20
-lastmod: 2026-11-14
+lastmod: 2026-12-04
 url: "/apa-itu-uasa/"
 draft: false
 categories: ["Pentaksiran"]
@@ -127,7 +127,9 @@ Untuk tarikh sebenar, rujuk makluman sekolah anak anda atau guru kelas.
 
 ---
 
-## UASA, UPSA, PBD dan Matriks Pembelajaran: Apa Bezanya?
+## Beza PBD dan UASA (serta UPSA dan Matriks Pembelajaran)
+
+**Ringkasnya:** PBD ialah penilaian guru **sepanjang tahun** dalam bilik darjah, dilaporkan dalam **TP1 hingga TP6**. UASA pula ialah **ujian bertulis pada akhir sesi**, dilaporkan dalam **peratus dan gred A hingga F**. Kedua-duanya muncul dalam laporan akhir tahun anak, tetapi mengukur perkara berbeza, jadi TP dan gred anak tidak semestinya sepadan.
 
 | | UASA | UPSA | PBD | Matriks Pembelajaran |
 |---|---|---|---|---|
@@ -167,6 +169,10 @@ Pendirian KPM setakat ini ialah UPSR dan PT3 tidak akan dikembalikan, dan pentak
 ### Apa maksud UASA?
 
 UASA ialah singkatan bagi **Ujian Akhir Sesi Akademik**, iaitu ujian bertulis pada akhir sesi persekolahan untuk murid Tahun 4 hingga 6 dan Tingkatan 1 hingga 3. Ia sebahagian daripada Pentaksiran Bilik Darjah (PBD).
+
+### Apa beza PBD dan UASA?
+
+PBD ialah penilaian berterusan oleh guru sepanjang tahun, dilaporkan dalam TP1 hingga TP6. UASA ialah ujian bertulis akhir sesi, dilaporkan dalam peratus dan gred A hingga F. UASA sebenarnya sebahagian daripada pentaksiran sekolah, tetapi laporannya berasingan daripada TP PBD.
 
 ### Apa maksud UASA sekolah rendah?
 

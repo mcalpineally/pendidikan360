@@ -1,7 +1,7 @@
 ---
 title: "Keputusan Matriks Tahun 4 2026: Tarikh Keluar, Cara Semak dan Maksud Gred A hingga F"
 date: 2026-10-03
-lastmod: 2026-12-03
+lastmod: 2026-12-04
 url: "/matriks-pembelajaran-tahun-4/"
 draft: false
 categories: ["Pentaksiran"]
@@ -167,7 +167,15 @@ Menurut Lembaga Peperiksaan, proses pelaporan MPT4 berjalan begini:
 
 Jadi, ibu bapa **tidak perlu menyemak keputusan di mana-mana portal**. SBPPA ialah sistem untuk sekolah, bukan untuk ibu bapa. Tunggu laporan daripada sekolah, dan hubungi guru kelas jika anak belum menerimanya selepas 4 Disember 2026. Berhati-hati dengan pautan "semak keputusan MPT4" yang tular di media sosial.
 
+**Tiada semakan MPT4 online atau "link keputusan MPT4" untuk ibu bapa.** Keputusan hanya diperoleh melalui slip laporan daripada sekolah. Perhatikan juga: Matriks Pembelajaran Tahun 4 **bukan** program Matrikulasi KPM (program pra-universiti selepas SPM). Carian "keputusan matrikulasi tahun 4" sebenarnya merujuk kepada MPT4.
+
 **Tip untuk ibu bapa:** gunakan skrip jawapan yang dikembalikan. Duduk bersama anak, lihat soalan yang salah, dan tanya bagaimana dia mendapat jawapannya. Ini lebih berguna daripada gred semata-mata.
+
+### How to check MPT4 results (English)
+
+There is **no online portal for parents** to check Matriks Pembelajaran Tahun 4 (MPT4) results. According to the Malaysian Examinations Syndicate (Lembaga Peperiksaan), results were released to schools through its SBPPA system between **29 November and 4 December 2026**. Each school printed the reports and handed them to parents, **in print or digital form**, together with the other school-based assessment (PBS) slips. Your child's **answer scripts are returned** as well.
+
+If your child has not received the report after 4 December 2026, contact the class teacher. Results use grades **A to F**, the same scale as [UASA](/gred-uasa/): A (82–100), B (66–81), C (50–65), D (35–49), E (20–34) and F (0–19).
 
 Untuk memahami gred dalam laporan, lihat [skala gred](#skala-gred) di atas, yang sama dengan [gred UASA](/gred-uasa/).
 
@@ -260,6 +268,10 @@ Menurut Lembaga Peperiksaan, pelaporan MPT4 dilaksanakan mulai 29 November hingg
 ### Bagaimana cara semak keputusan MPT4?
 
 Tiada semakan dalam talian untuk ibu bapa. Laporan dikeluarkan oleh Lembaga Peperiksaan melalui SBPPA, dicetak oleh Setiausaha Pentaksiran sekolah, dan diserahkan kepada ibu bapa dalam bentuk bercetak atau digital bersama slip PBS yang lain.
+
+### Boleh semak keputusan MPT4 online?
+
+Tidak. Tiada portal atau pautan semakan online untuk ibu bapa. Keputusan diserahkan oleh sekolah dalam bentuk slip laporan, bercetak atau digital.
 
 ### Adakah kertas jawapan MPT4 dikembalikan?
 

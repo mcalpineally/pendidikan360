@@ -1,7 +1,7 @@
 ---
 title: "Takwim Sekolah 2027 Kumpulan A & B: Tarikh Buka Sekolah, Cuti Penggal dan Minggu Persekolahan"
 date: 2026-10-04
-lastmod: 2026-11-20
+lastmod: 2026-12-04
 url: "/takwim-persekolahan-2027/"
 draft: false
 categories: ["Info Sekolah"]
@@ -207,8 +207,8 @@ Sebelum berkongsi, bandingkan infografik dengan dokumen rasmi KPM. Pautannya ada
 
 ## Soalan lazim
 
-**Bila sekolah buka tahun 2027?**
-Sesi persekolahan 2027 bermula pada Isnin, 4 Januari 2027 untuk Kumpulan A dan Kumpulan B.
+**Bila buka sekolah 2027?**
+Sekolah dibuka pada **Isnin, 4 Januari 2027** untuk semua negeri, iaitu Kumpulan A dan Kumpulan B.
 
 **Bila cuti sekolah Mac 2027?**
 Kumpulan A bercuti pada 5 hingga 13 Mac 2027, dan Kumpulan B pada 6 hingga 14 Mac 2027. Hari Raya Puasa (10–11 Mac) jatuh dalam tempoh cuti ini.

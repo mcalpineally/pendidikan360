@@ -1,12 +1,12 @@
 ---
-title: "Pentaksiran Bilik Darjah (PBD): Maksud, Jadual TP1–TP6 dan Beza dengan UASA"
+title: "Maksud PBD (Pentaksiran Bilik Darjah): Jadual TP1–TP6 dan Beza PBD dengan UASA"
 date: 2026-10-01
-lastmod: 2026-10-20
+lastmod: 2026-12-04
 url: "/apa-itu-pbd/"
 draft: false
 categories: ["Pentaksiran"]
 tags: ["PBD", "Pentaksiran Bilik Darjah", "Maksud PBD", "Tahap Penguasaan", "UASA", "Matriks Pembelajaran", "Standard Prestasi"]
-description: "Pentaksiran Bilik Darjah (PBD) dilaporkan dalam TP1–TP6, bukan markah. Lihat jadual deskriptor TP, cara guru melaksanakan PBD, dan beza PBD, UASA serta Matriks Tahun 4."
+description: "Maksud PBD dalam pendidikan: Pentaksiran Bilik Darjah, penilaian guru sepanjang tahun yang dilaporkan dalam TP1–TP6, bukan markah. Lihat jadual deskriptor TP, cara guru melaksanakan PBD, dan beza PBD, UASA serta Matriks Tahun 4."
 ShowToc: true
 TocOpen: true
 cover:
@@ -175,6 +175,10 @@ Sepanjang tahun, semasa PdP biasa. Tiada minggu khas untuk PBD: guru mentaksir m
 ### Adakah PBD ada peperiksaan?
 
 Tidak. PBD bukan peperiksaan dan tiada kertas PBD yang diduduki serentak oleh semua murid. Guru boleh menggunakan ujian bertulis sebagai salah satu kaedah mengumpul bukti, tetapi hasilnya ditafsir sebagai Tahap Penguasaan. Peperiksaan akhir tahun bagi Tahun 1 hingga 3 dimansuhkan mulai 2019. Bagi Tahun 4 hingga 6 dan Tingkatan 1 hingga 3, ujian akhir sesi ialah **UASA**, yang berasingan daripada PBD.
+
+### Apa beza PBD dan UASA?
+
+PBD ialah penilaian guru sepanjang tahun dan dilaporkan dalam TP1 hingga TP6. UASA ialah ujian bertulis akhir sesi dan dilaporkan dalam peratus dan gred A hingga F. Lihat jadual perbandingan penuh dalam bahagian [PBD, UASA dan Matriks Pembelajaran](#pbd-uasa-dan-matriks-pembelajaran-apa-bezanya).
 
 ### Markah PBD diberikan dalam bentuk apa?
 
