@@ -208,7 +208,7 @@ Sebelum berkongsi, bandingkan infografik dengan dokumen rasmi KPM. Pautannya ada
 ## Soalan lazim
 
 **Bila buka sekolah 2027?**
-Sekolah dibuka pada **Isnin, 4 Januari 2027** untuk semua negeri, iaitu Kumpulan A dan Kumpulan B.
+Sekolah dibuka pada **Isnin, 4 Januari 2027** untuk semua negeri, iaitu Kumpulan A dan Kumpulan B. Ini termasuk **Kedah, Kelantan dan Terengganu**: walaupun negeri Kumpulan A biasanya bersekolah dari Ahad, hari pertama sesi 2027 ialah Isnin, 4 Januari.
 
 **Bila cuti sekolah Mac 2027?**
 Kumpulan A bercuti pada 5 hingga 13 Mac 2027, dan Kumpulan B pada 6 hingga 14 Mac 2027. Hari Raya Puasa (10–11 Mac) jatuh dalam tempoh cuti ini.

@@ -1,7 +1,7 @@
 ---
 title: "TP1 hingga TP6: Maksud Tahap Penguasaan PBD dan Cara Guru Menentukannya"
 date: 2026-10-06
-lastmod: 2026-12-04
+lastmod: 2026-12-05
 url: "/tp1-hingga-tp6/"
 draft: false
 categories: ["Pentaksiran"]
@@ -140,13 +140,28 @@ Lima contoh bagi setiap TP, contoh dalam Bahasa Inggeris dan formula menulis ula
 **Apa maksud TP dalam PBD?**
 TP ialah Tahap Penguasaan, iaitu enam tahap (TP1 hingga TP6) yang menerangkan sejauh mana murid menguasai sesuatu standard pembelajaran.
 
+**Apa maksud TP1?**
+TP1 bermaksud murid **tahu perkara asas** atau boleh melakukan kemahiran asas, tetapi masih memerlukan bimbingan. Dalam bahasa mudah: "Saya kenal."
+
+**Apa maksud TP2?**
+TP2 bermaksud murid **faham dan boleh menerangkan** perkara yang dipelajari, tetapi belum boleh melaksanakannya sendiri. "Saya faham dan boleh terangkan."
+
 **Apa maksud TP3?**
 TP3 bermaksud murid boleh menggunakan pengetahuan untuk melaksanakan kemahiran atau tugasan dalam sesuatu situasi. Ia dianggap tahap minimum yang perlu dicapai.
+
+**Apa maksud TP4?**
+TP4 bermaksud murid boleh melaksanakan kemahiran atau tugasan **mengikut prosedur, secara analitik dan sistematik**. Ia satu tahap di atas tahap minimum (TP3). "Saya boleh buat dengan betul dan teratur."
+
+**Apa maksud TP5?**
+TP5 bermaksud murid boleh melaksanakan kemahiran dalam **situasi baharu**, secara tekal dan bersikap positif. "Saya boleh buat dalam situasi baharu, secara konsisten."
+
+**Apa maksud TP6?**
+TP6 ialah tahap tertinggi: murid menggunakan pengetahuan dalam situasi baharu secara **kreatif dan inovatif**, dan tingkah lakunya boleh dicontohi. "Saya boleh cipta sesuatu dan bantu orang lain."
 
 **Anak saya dapat TP2. Adakah dia gagal?**
 Tidak. PBD tidak mempunyai "lulus" atau "gagal". TP2 bermaksud anak sudah faham tetapi belum boleh mengaplikasikan kemahiran itu sendiri, jadi dia memerlukan bimbingan tambahan.
 
-**TP5 berapa markah? TP6 berapa markah?**
+**TP4, TP5 atau TP6 berapa markah?**
 Tiada. TP1 hingga TP6 **tidak mempunyai markah atau peratus yang setara**, dan KPM tidak menetapkan jadual penukaran. TP menerangkan kualiti penguasaan, contohnya TP5 bermaksud murid boleh mengaplikasikan kemahiran dalam situasi baharu secara konsisten. Markah dan gred hanya digunakan dalam UASA; lihat julatnya dalam [Gred UASA 2026](/gred-uasa/). Jika anda melihat jadual "TP ke markah" di media sosial, ia bukan rujukan rasmi.
 
 **Berapa kali laporan PBD dikeluarkan?**

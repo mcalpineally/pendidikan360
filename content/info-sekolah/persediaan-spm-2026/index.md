@@ -1,11 +1,12 @@
 ---
-title: "Persediaan SPM 2026: Pelan Ulang Kaji 6 Minggu Ikut Jadual Sebenar (23 Nov–17 Dis)"
+title: "SPM 2026: Jadual Ulangan 8 Kertas (11–18 Januari 2027) dan Persediaan Calon"
 date: 2026-10-12
+lastmod: 2026-12-05
 url: "/persediaan-spm-2026/"
 draft: false
 categories: ["Info Sekolah"]
-tags: ["SPM 2026", "Jadual SPM 2026", "Persediaan SPM", "Tips Ulang Kaji SPM", "Ujian Bertutur SPM", "Ulang Kaji Berjarak", "Teknik Belajar"]
-description: "Kertas bertulis SPM 2026 bermula 23 November, bukan 26 Oktober. Tarikh penting, jadual kertas teras, pelan ulang kaji minggu demi minggu dan senarai semak percuma."
+tags: ["SPM 2026", "Ulangan SPM 2026", "Kertas SPM Bocor", "Jadual SPM 2026", "Persediaan SPM", "Tips Ulang Kaji SPM", "Ujian Bertutur SPM", "Ulang Kaji Berjarak", "Teknik Belajar"]
+description: "8 kertas SPM 2026 dijadual semula 11–18 Januari 2027 akibat kebocoran soalan: Matematik K2, Sejarah K1, Biologi, Perniagaan K2, Sains dan Fizik K1. Jadual penuh dan persediaan calon."
 ShowToc: true
 TocOpen: false
 cover:
@@ -22,6 +23,35 @@ Maknanya, jika anda membaca artikel ini pada pertengahan Oktober, anda masih ada
 Artikel ini menyusun tarikh penting SPM 2026, jadual kertas teras, dan pelan ulang kaji minggu demi minggu yang mengambil kira ujian bertutur dan ujian amali yang berlaku sebelum kertas bertulis.
 
 ---
+
+> **Kemas kini 5 Disember 2026: 8 kertas SPM 2026 dijadual semula pada 11 hingga 18 Januari 2027** berikutan insiden kebocoran soalan. Lima kertas perlu diduduki semula dan tiga lagi ditangguhkan. Lihat [jadual ulangan SPM 2026](#jadual-ulangan-spm-2026-11--18-januari-2027) di bawah.
+
+## Jadual Ulangan SPM 2026 (11 – 18 Januari 2027)
+
+Lembaga Peperiksaan (LP) mengumumkan pada **5 Disember 2026** bahawa lapan kertas SPM 2026 dijadual semula antara **11 hingga 18 Januari 2027**, berikutan insiden kebocoran soalan. KPM sebelum itu telah membuat laporan polis untuk siasatan lanjut. Menurut LP, tarikh ini dipilih supaya peperiksaan dapat diselesaikan seawal yang munasabah tanpa menjejaskan keselamatan dan integritinya.
+
+| Tarikh | Kertas | Status |
+|---|---|---|
+| Isnin, 11 Jan 2027 | Matematik Kertas 2 | Duduki semula |
+| Selasa, 12 Jan 2027 | Sains Kertas 1, Sains Kertas 2, Fizik Kertas 1 | Ditangguhkan (belum diduduki) |
+| Rabu, 13 Jan 2027 | Sejarah Kertas 1, Perniagaan Kertas 2 | Duduki semula |
+| Khamis, 14 Jan 2027 | Tiada peperiksaan (cuti Hari Keputeraan Yang di-Pertuan Besar Negeri Sembilan) | |
+| Isnin, 18 Jan 2027 | Biologi Kertas 1, Biologi Kertas 2 | Duduki semula |
+
+**Kertas yang perlu diduduki semula (5):** Matematik K2, Sejarah K1, Perniagaan K2, Biologi K1 dan Biologi K2.
+**Kertas yang ditangguhkan (3):** Sains K1, Sains K2 dan Fizik K1.
+
+Masa setiap kertas dan arahan lanjut akan dimaklumkan melalui sekolah. Rujuk pengumuman rasmi LP dan maklumat daripada pusat peperiksaan anda sebagai pengesahan akhir.
+
+### Apa calon perlu buat sekarang?
+
+- **Semak kertas anda.** Hanya calon yang mengambil kertas di atas terlibat. Kertas lain tidak berubah.
+- **Jangan berhenti ulang kaji sepenuhnya.** Anda ada kira-kira lima minggu. Rehat dahulu beberapa hari selepas kertas terakhir anda pada Disember, kemudian ulang kaji ringan 1 hingga 2 jam sehari.
+- **Fokus pada kertas yang terlibat sahaja.** Gunakan kertas soalan tahun lepas dan senarai kesilapan anda. Teknik ulang kaji berjarak dan latihan menjawab dalam [Tiga Teknik yang Paling Berbaloi](#tiga-teknik-yang-paling-berbaloi-dalam-enam-minggu) masih sesuai.
+- **Dua minggu terakhir (4 – 17 Jan):** latih kertas penuh dalam masa sebenar, terutamanya Matematik K2 yang diduduki paling awal pada 11 Januari.
+
+LP belum mengumumkan sebarang perubahan tarikh keputusan SPM 2026 setakat 5 Disember 2026.
+
 
 ## Tarikh Penting SPM 2026
 
@@ -42,7 +72,9 @@ Seramai **420,879 calon** berdaftar untuk SPM 2026 di **3,334 pusat peperiksaan*
 
 ## Jadual Kertas Teras dan Elektif Utama
 
-Jadual di bawah berdasarkan Jadual Waktu Peperiksaan SPM 2026 Lembaga Peperiksaan. Rujuk salinan rasmi yang diedarkan sekolah, terutamanya bagi mata pelajaran elektif lain.
+> **Nota:** Matematik K2, Sejarah K1, Biologi K1 dan K2, Sains K1 dan K2, dan Fizik K1 kini dijadual semula pada Januari 2027. Lihat [jadual ulangan](#jadual-ulangan-spm-2026-11--18-januari-2027).
+
+Jadual di bawah ialah jadual asal berdasarkan Jadual Waktu Peperiksaan SPM 2026 Lembaga Peperiksaan. Rujuk salinan rasmi yang diedarkan sekolah, terutamanya bagi mata pelajaran elektif lain.
 
 | Tarikh | Kertas | Masa |
 |---|---|---|
@@ -161,6 +193,18 @@ Peranan paling berguna ibu bapa dalam enam minggu ini bukan menambah jam belajar
 
 ## Soalan Lazim
 
+### Kertas SPM 2026 mana yang perlu diduduki semula?
+
+Lima kertas perlu diduduki semula: Matematik Kertas 2, Sejarah Kertas 1, Perniagaan Kertas 2, Biologi Kertas 1 dan Biologi Kertas 2. Tiga lagi ditangguhkan sebelum diduduki: Sains Kertas 1, Sains Kertas 2 dan Fizik Kertas 1.
+
+### Bila tarikh ulangan SPM 2026?
+
+Antara 11 hingga 18 Januari 2027: Matematik K2 (11 Jan), Sains K1, Sains K2 dan Fizik K1 (12 Jan), Sejarah K1 dan Perniagaan K2 (13 Jan), serta Biologi K1 dan K2 (18 Jan). Tiada peperiksaan pada 14 Januari.
+
+### Adakah keputusan SPM 2026 akan lewat?
+
+Setakat 5 Disember 2026, LP belum mengumumkan perubahan tarikh keputusan SPM 2026.
+
 ### Bila SPM 2026 bermula?
 
 Ujian Bertutur Bahasa Melayu bermula pada 26 Oktober 2026. Peperiksaan bertulis bermula pada **Isnin, 23 November 2026**, dengan Bahasa Melayu, dan tamat pada **Khamis, 17 Disember 2026**, dengan Matematik Tambahan.
@@ -195,6 +239,8 @@ Enam minggu sebelum kertas bertulis SPM 2026 cukup untuk mengubah keputusan, tet
 
 ## Sumber
 
+- RTM, [SPM 2026: Lapan kertas peperiksaan dijadual semula 11 hingga 18 Januari 2027](https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/spm-2026-lapan-kertas-peperiksaan-dijadual-semula-11-hingga-18-januari-2027/) (5 Disember 2026)
+- Utusan Melayu Plus, [SPM 2026: Lapan kertas peperiksaan dijadual semula 11 hingga 18 Januari 2027](https://utusanmelayuplus.com/spm-2026-lapan-kertas-peperiksaan-dijadual-semula-11-hingga-18-januari-2027/) (5 Disember 2026)
 - New Straits Times, [420,879 candidates to sit SPM written exams from Nov 23 to Dec 17](https://www.nst.com.my/amp/news/nation/2026/08/1513647/updated-420879-candidates-sit-spm-written-exams-nov-23-dec-17) (18 Ogos 2026)
 - Malay Mail, [SPM 2026 written exams set November 23 to December 17, oral and practical earlier](https://www.malaymail.com/news/malaysia/2026/08/18/spm-2026-written-exams-set-november-23-to-december-17-oral-and-practical-earlier/231785) (18 Ogos 2026)
 - SAYS, [Kementerian Pendidikan mohon maaf, betulkan semula tarikh jadual ujian mendengar SPM](https://says.com/my/seismik/kementerian-pendidikan-mohon-maaf-betulkan-semula-tarikh-jadual-ujian-mendengar-spm) (19 Ogos 2026)
