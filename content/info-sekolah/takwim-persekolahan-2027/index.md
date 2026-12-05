@@ -1,12 +1,12 @@
 ---
 title: "Takwim Sekolah 2027 Kumpulan A & B: Tarikh Buka Sekolah, Cuti Penggal dan Minggu Persekolahan"
 date: 2026-10-04
-lastmod: 2026-12-04
+lastmod: 2026-12-05
 url: "/takwim-persekolahan-2027/"
 draft: false
 categories: ["Info Sekolah"]
 tags: ["Takwim Sekolah 2027", "Takwim Persekolahan 2027", "Jadual Persekolahan 2027", "Cuti Sekolah 2027", "Kalendar Akademik 2027", "Cuti Perayaan KPM", "Kumpulan A", "Kumpulan B"]
-description: "Sekolah buka 4 Jan 2027. Cuti penggal 1: 5–13 Mac (A), 6–14 Mac (B). Cuti pertengahan tahun: 21 Mei–5 Jun (A), 22 Mei–6 Jun (B). Semua tarikh cuti Kumpulan A & B, mengikut negeri, dan jadual Minggu 1 hingga 44."
+description: "Sekolah buka 4 Jan 2027. Jadual persekolahan dan semua cuti Kumpulan A & B, Minggu 1 hingga 44. Muat turun PDF takwim 2027 percuma, sedia dicetak."
 ShowToc: true
 TocOpen: false
 cover:
@@ -30,7 +30,7 @@ Artikel ini menyusun semua tarikh dalam dokumen rasmi KPM: cuti penggal, cuti ta
 
 {{< bahan slug="takwim-2027" tajuk="Takwim Sekolah 2027 (PDF boleh cetak)" teks="Satu muka surat A4 untuk Kumpulan A dan satu untuk Kumpulan B. Semua cuti sekolah, cuti tambahan KPM dan cuti umum ditanda. Percuma, dihantar terus ke e-mel anda." >}}
 
-## Ringkasan pantas
+## Ringkasan pantas: jadual persekolahan 2027
 
 | | Kumpulan A | Kumpulan B |
 |---|---|---|
