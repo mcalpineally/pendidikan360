@@ -1,7 +1,7 @@
 ---
 title: "Contoh Ulasan PBD Akhir Tahun 2026: 36 Ulasan TP1 hingga TP6 dan Cara Menulisnya"
 date: 2026-11-05
-lastmod: 2026-11-05
+lastmod: 2026-12-05
 url: "/contoh-ulasan-pbd/"
 draft: false
 categories: ["Pentaksiran"]
@@ -63,7 +63,7 @@ Murid di TP1 tahu perkara asas tetapi memerlukan bimbingan. Ulasan wajar menghar
 
 Murid di TP2 faham dan boleh menerangkan, tetapi belum boleh melaksanakan tugasan secara sendiri.
 
-1. "Siti boleh menerangkan maksud pecahan dengan contoh gambar. Langkah seterusnya ialah menggunakan pecahan untuk menyelesaikan soalan mudah."
+1. "Sofea boleh menerangkan maksud satu perdua dan satu perempat menggunakan gambar piza. Langkah seterusnya ialah membandingkan dua pecahan mudah tanpa gambar."
 2. "Irfan boleh menceritakan semula isi cerita yang dibaca dengan ayatnya sendiri. Dia perlu berlatih menulis isi tersebut dalam perenggan yang lengkap."
 3. "Aisyah faham perbezaan haiwan vertebrata dan invertebrata. Dia perlu lebih yakin mengelaskan haiwan yang belum pernah dilihatnya."
 4. "Darren boleh menerangkan langkah mengukur panjang dengan pembaris. Cabaran seterusnya ialah mengukur dengan tepat tanpa bantuan rakan."
@@ -93,7 +93,7 @@ Murid di TP4 melaksanakan tugasan mengikut prosedur yang betul dan teratur. Lang
 
 TP5 menunjukkan murid boleh mengaplikasikan kemahiran dalam situasi baharu secara tekal dan bersikap positif.
 
-1. "Kavitha mengaplikasikan kemahiran menulis karangan dalam pelbagai tajuk dengan tekal dan yakin."
+1. "Revathi menulis karangan berpandukan isi sendiri untuk tajuk yang belum pernah dibincangkan di kelas, dengan perenggan yang tersusun. Dia boleh mula mencuba gaya penulisan yang lebih menarik."
 2. "Adam menggunakan kemahiran pecahan untuk menyelesaikan masalah harian yang baharu dengan betul dan konsisten. Dia juga gigih mencuba soalan mencabar."
 3. "Sofea membentang hasil kerja kumpulan dengan yakin dan jelas dalam pelbagai situasi. Teruskan peranannya sebagai jurucakap kumpulan."
 4. "Ethan merancang dan menjalankan penyiasatan sains sendiri dengan langkah yang betul. Dia bersikap positif walaupun hasil awal tidak seperti dijangka."
@@ -103,7 +103,7 @@ TP5 menunjukkan murid boleh mengaplikasikan kemahiran dalam situasi baharu secar
 
 TP6 ialah tahap tertinggi: murid kreatif, inovatif dan boleh dicontohi. Ulasan wajar menyebut sumbangan murid kepada orang lain.
 
-1. "Haziq menghasilkan idea projek sains yang kreatif dan membantu rakan memahami konsep. Teruskan peranan sebagai pembimbing rakan sebaya."
+1. "Hakim mereka bentuk eksperimen sendiri untuk menguji faktor yang mempengaruhi pertumbuhan anak benih, dan menerangkan dapatannya kepada kelas dengan jelas. Teruskan sikap ingin tahu ini."
 2. "Alya mencipta cerita pendek yang asli dengan gaya bahasa yang menarik. Karyanya sesuai dijadikan contoh kepada rakan sekelas."
 3. "Wei Jie mereka cara penyelesaian sendiri untuk masalah matematik yang kompleks dan boleh menerangkannya kepada rakan."
 4. "Aqil menjadi contoh dalam amalan adab dan ibadah di sekolah, serta mengajak rakan melakukan perkara yang sama."
