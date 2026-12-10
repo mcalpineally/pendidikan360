@@ -1,7 +1,7 @@
 ---
 title: "Takwim Sekolah 2027 Kumpulan A & B: Tarikh Buka Sekolah, Cuti Penggal dan Minggu Persekolahan"
 date: 2026-10-04
-lastmod: 2026-12-05
+lastmod: 2026-12-10
 url: "/takwim-persekolahan-2027/"
 draft: false
 categories: ["Info Sekolah"]
@@ -17,7 +17,8 @@ cover:
 ---
 
 > **Tarikh penting takwim sekolah 2027**
-> - **Sekolah buka:** Isnin, 4 Januari 2027 (semua negeri)
+> - **Sekolah buka:** Isnin, 4 Januari 2027 (sekolah harian, semua negeri)
+> - **Kolej Vokasional:** 5 Januari · **murid baharu Tingkatan 1 dan 4 sekolah khusus:** 19 Januari 2027 *(kemas kini 9 Dis)*
 > - **Cuti Penggal 1:** 5–13 Mac (Kumpulan A) · 6–14 Mac (Kumpulan B)
 > - **Cuti Pertengahan Tahun:** 21 Mei–5 Jun (A) · 22 Mei–6 Jun (B); murid kembali Selasa, 8 Jun
 > - **Cuti Penggal 2:** 27 Ogos–4 Sep (A) · 28 Ogos–5 Sep (B)
@@ -43,6 +44,23 @@ Artikel ini menyusun semua tarikh dalam dokumen rasmi KPM: cuti penggal, cuti ta
 | Minggu persekolahan | 44 minggu | 44 minggu |
 
 Sesi 2028 pula akan bermula serentak untuk semua negeri pada **3 Januari 2028**. Menurut KPM, tujuannya ialah menyelaraskan pembukaan sesi persekolahan di seluruh negara.
+
+## Tarikh buka sekolah 2027 mengikut jenis sekolah (kemas kini 9 Disember)
+
+Pada **9 Disember 2026**, Menteri Pendidikan Datuk Seri Fadhlina Sidek mengumumkan susunan tarikh kemasukan sesi 2027 mengikut jenis institusi. Menurut kenyataan itu, susunan ini dibuat supaya pembelajaran murid tidak terjejas susulan penjadualan semula beberapa kertas SPM 2026 ke Januari 2027, dan kebajikan calon SPM terus terpelihara.
+
+| Jenis sekolah | Tarikh |
+|---|---|
+| **Sekolah harian** (semua negeri, Kumpulan A dan B) | **Isnin, 4 Januari 2027** |
+| **Kolej Vokasional** | Selasa, 5 Januari 2027 |
+| **Sekolah khusus (berasrama)**, murid sedia ada | Masuk asrama Ahad, 3 Januari; kelas bermula Isnin, 4 Januari 2027 |
+| **Sekolah khusus**, murid baharu **Tingkatan 1 dan Tingkatan 4** | **Selasa, 19 Januari 2027** |
+
+**Apa maknanya:**
+
+- **Sekolah harian tidak berubah.** Murid sekolah rendah dan menengah harian tetap bersekolah mulai 4 Januari 2027, seperti dalam Kalendar Akademik 2027.
+- **Kemasukan murid baharu Tingkatan 1 dan 4 ke sekolah khusus dilewatkan ke 19 Januari**, selepas kertas SPM terakhir (Biologi, 18 Januari). Ibu bapa yang anaknya ditawarkan tempat di sekolah berasrama perlu menyemak surat tawaran dan arahan sekolah masing-masing.
+- Jadual ulangan kertas SPM 2026 ada dalam [Persediaan SPM 2026](/persediaan-spm-2026/#jadual-ulangan-spm-2026-11--18-januari-2027).
 
 ## Negeri anda dalam kumpulan mana?
 
@@ -208,7 +226,13 @@ Sebelum berkongsi, bandingkan infografik dengan dokumen rasmi KPM. Pautannya ada
 ## Soalan lazim
 
 **Bila buka sekolah 2027?**
-Sekolah dibuka pada **Isnin, 4 Januari 2027** untuk semua negeri, iaitu Kumpulan A dan Kumpulan B. Ini termasuk **Kedah, Kelantan dan Terengganu**: walaupun negeri Kumpulan A biasanya bersekolah dari Ahad, hari pertama sesi 2027 ialah Isnin, 4 Januari.
+Sekolah harian dibuka pada **Isnin, 4 Januari 2027** untuk semua negeri, iaitu Kumpulan A dan Kumpulan B. Ini termasuk **Kedah, Kelantan dan Terengganu**: walaupun negeri Kumpulan A biasanya bersekolah dari Ahad, hari pertama sesi 2027 ialah Isnin, 4 Januari. Kolej Vokasional bermula 5 Januari, manakala murid baharu Tingkatan 1 dan 4 di sekolah khusus masuk pada 19 Januari 2027.
+
+**Bila kemasukan Tingkatan 1 dan Tingkatan 4 sekolah berasrama 2027?**
+Murid baharu Tingkatan 1 dan Tingkatan 4 di sekolah khusus masuk pada **Selasa, 19 Januari 2027**, menurut pengumuman KPM pada 9 Disember 2026. Murid sedia ada masuk asrama pada 3 Januari dan memulakan kelas pada 4 Januari.
+
+**Adakah tarikh buka sekolah 2027 berubah kerana SPM?**
+Tidak bagi sekolah harian: tarikhnya kekal 4 Januari 2027. Yang berubah ialah kemasukan murid baharu Tingkatan 1 dan 4 di sekolah khusus (19 Januari), supaya tidak bertembung dengan kertas ulangan SPM 2026 pada 11 hingga 18 Januari.
 
 **Bila cuti sekolah Mac 2027?**
 Kumpulan A bercuti pada 5 hingga 13 Mac 2027, dan Kumpulan B pada 6 hingga 14 Mac 2027. Hari Raya Puasa (10–11 Mac) jatuh dalam tempoh cuti ini.
@@ -233,4 +257,5 @@ Sesi 2028 bermula serentak untuk semua negeri pada 3 Januari 2028.
 1. Kementerian Pendidikan Malaysia. *Kalendar Akademik Tahun 2027* (Lampiran A, B dan C). [moe.gov.my](https://www.moe.gov.my/storage/files/shares/Takwim/Takwim%20Persekolahan/Kalendar%20Akademik%20Tahun%202027.pdf)
 2. Jabatan Perdana Menteri. *Jadual Hari Kelepasan Am Persekutuan dan Negeri 2027*. [kabinet.gov.my](https://www.kabinet.gov.my/hari-kelepasan-am/)
 3. Berita RTM. "KPM umum Sesi Persekolahan 2027 bermula 4 Januari", 3 Oktober 2026. [berita.rtm.gov.my](https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/kpm-umum-sesi-persekolahan-2027-bermula-4-januari/)
-4. Media Selangor. "Kalendar akademik 2027 bermula 4 Januari, berakhir Disember", Oktober 2026. [mediaselangor.com](https://mediaselangor.com/ms/2026/10/398980)
+4. Berita RTM. "Tarikh buka sekolah 2027 disusun semula", 9 Disember 2026. [berita.rtm.gov.my](https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/tarikh-buka-sekolah-2027-disusun-semula/)
+5. Media Selangor. "Kalendar akademik 2027 bermula 4 Januari, berakhir Disember", Oktober 2026. [mediaselangor.com](https://mediaselangor.com/ms/2026/10/398980)

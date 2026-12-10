@@ -1,7 +1,7 @@
 ---
 title: "SPM 2026: Jadual Ulangan 8 Kertas (11–18 Januari 2027) dan Persediaan Calon"
 date: 2026-10-12
-lastmod: 2026-12-05
+lastmod: 2026-12-10
 url: "/persediaan-spm-2026/"
 draft: false
 categories: ["Info Sekolah"]
@@ -51,6 +51,8 @@ Masa setiap kertas dan arahan lanjut akan dimaklumkan melalui sekolah. Rujuk pen
 - **Dua minggu terakhir (4 – 17 Jan):** latih kertas penuh dalam masa sebenar, terutamanya Matematik K2 yang diduduki paling awal pada 11 Januari.
 
 LP belum mengumumkan sebarang perubahan tarikh keputusan SPM 2026 setakat 5 Disember 2026.
+
+**Kemas kini 9 Disember 2026:** KPM menyusun semula tarikh kemasukan sesi 2027 susulan jadual ulangan ini. Sekolah harian tetap dibuka 4 Januari 2027, tetapi murid baharu Tingkatan 1 dan 4 di sekolah khusus masuk pada 19 Januari 2027, selepas kertas SPM terakhir. Butiran penuh dalam [Takwim Sekolah 2027](/takwim-persekolahan-2027/#tarikh-buka-sekolah-2027-mengikut-jenis-sekolah-kemas-kini-9-disember).
 
 
 ## Tarikh Penting SPM 2026
@@ -239,6 +241,7 @@ Enam minggu sebelum kertas bertulis SPM 2026 cukup untuk mengubah keputusan, tet
 
 ## Sumber
 
+- RTM, [Tarikh buka sekolah 2027 disusun semula](https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/tarikh-buka-sekolah-2027-disusun-semula/) (9 Disember 2026)
 - RTM, [SPM 2026: Lapan kertas peperiksaan dijadual semula 11 hingga 18 Januari 2027](https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/spm-2026-lapan-kertas-peperiksaan-dijadual-semula-11-hingga-18-januari-2027/) (5 Disember 2026)
 - Utusan Melayu Plus, [SPM 2026: Lapan kertas peperiksaan dijadual semula 11 hingga 18 Januari 2027](https://utusanmelayuplus.com/spm-2026-lapan-kertas-peperiksaan-dijadual-semula-11-hingga-18-januari-2027/) (5 Disember 2026)
 - New Straits Times, [420,879 candidates to sit SPM written exams from Nov 23 to Dec 17](https://www.nst.com.my/amp/news/nation/2026/08/1513647/updated-420879-candidates-sit-spm-written-exams-nov-23-dec-17) (18 Ogos 2026)
