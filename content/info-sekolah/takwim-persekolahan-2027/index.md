@@ -191,7 +191,7 @@ Jadual Hari Kelepasan Am Persekutuan 2027 yang dikeluarkan oleh Jabatan Perdana 
 | Hari Malaysia | 16 Sep (Khamis) | Cuti | Cuti |
 | Hari Deepavali | 28 Okt (Khamis) | Cuti | Cuti (kecuali Sarawak) |
 
-Tarikh perayaan Islam dan Deepavali dalam jadual JPM ditanda "tertakluk kepada perubahan". Cuti umum negeri, seperti Hari Keputeraan Sultan, disenaraikan dalam artikel [Cuti Sekolah 2027 Mengikut Negeri](/cuti-sekolah-2027/).
+Tarikh perayaan Islam dan Deepavali dalam jadual JPM ditanda "tertakluk kepada perubahan". Cuti umum negeri, seperti Hari Keputeraan Sultan, disenaraikan dalam artikel [Cuti Umum 2027 Mengikut Negeri](/cuti-sekolah-2027/).
 
 ## Tarikh sebenar kembali ke sekolah selepas cuti
 

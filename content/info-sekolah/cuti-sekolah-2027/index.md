@@ -1,97 +1,52 @@
 ---
-title: "Cuti Sekolah 2027: Tarikh Cuti Penggal, Raya, Deepavali dan Cuti Negeri (Kumpulan A & B)"
+title: "Cuti Umum 2027 Mengikut Negeri: Senarai Penuh dan Kesan pada Cuti Sekolah"
 date: 2026-10-16
-lastmod: 2026-11-14
+lastmod: 2026-12-10
 url: "/cuti-sekolah-2027/"
 draft: false
 categories: ["Info Sekolah"]
-tags: ["Cuti Sekolah 2027", "Cuti Perayaan KPM 2027", "Cuti Deepavali 2027", "Cuti Umum 2027", "Cuti Umum Negeri 2027", "Kumpulan A", "Kumpulan B", "Takwim Sekolah 2027", "Cuti Tambahan KPM"]
-description: "Cuti sekolah 2027: cuti penggal 1 pada 5–13 Mac (A) dan 6–14 Mac (B), cuti Hari Raya, Hari Raya Haji dan Deepavali, cuti tambahan KPM, dan cuti umum setiap negeri. Berdasarkan data KPM dan JPM."
+tags: ["Cuti Umum 2027", "Hari Kelepasan Am 2027", "Cuti Sekolah 2027", "Cuti Perayaan KPM 2027", "Cuti Deepavali 2027", "Cuti Umum 2027", "Cuti Umum Negeri 2027", "Kumpulan A", "Kumpulan B", "Takwim Sekolah 2027", "Cuti Tambahan KPM"]
+description: "Senarai cuti umum 2027 mengikut negeri: cuti persekutuan dan cuti negeri dengan tarikh dan hari, serta sama ada sekolah ditutup (Kumpulan A & B). Berdasarkan jadual JPM dan KPM."
 ShowToc: true
 TocOpen: false
 cover:
   image: "featured.jpg"
-  alt: "Cuti sekolah 2027 mengikut negeri"
-  caption: "Cuti sekolah 2027 mengikut negeri, berdasarkan Kalendar Akademik 2027 KPM dan Jadual Hari Kelepasan Am 2027 JPM"
+  alt: "Cuti umum 2027 mengikut negeri"
+  caption: "Cuti umum 2027 mengikut negeri, berdasarkan Kalendar Akademik 2027 KPM dan Jadual Hari Kelepasan Am 2027 JPM"
   relative: true
 ---
 
-Cuti sekolah 2027 terdiri daripada tiga lapisan: **cuti penggal** yang sama untuk semua sekolah dalam satu kumpulan, **cuti tambahan perayaan KPM**, dan **cuti umum negeri** yang berbeza bagi setiap negeri. Lapisan ketiga inilah yang paling kerap ditanya ibu bapa, kerana takwim KPM tidak menyenaraikannya.
+Malaysia mempunyai **15 hari kelepasan am persekutuan** pada 2027, ditambah cuti umum **negeri** yang berbeza bagi setiap negeri, menurut Jadual Hari Kelepasan Am Persekutuan dan Negeri 2027 yang dikeluarkan oleh Jabatan Perdana Menteri (JPM). Artikel ini menyenaraikan **semua cuti umum 2027 mengikut negeri**, dengan tarikh, hari, dan sama ada sekolah ditutup pada hari itu.
 
-Artikel ini menyusun cuti sekolah 2027 **mengikut negeri**, berdasarkan Kalendar Akademik 2027 KPM dan Jadual Hari Kelepasan Am Persekutuan dan Negeri 2027 yang dikeluarkan oleh Jabatan Perdana Menteri (JPM). Untuk takwim penuh, termasuk bilangan hari persekolahan, lihat [Takwim Sekolah 2027](/takwim-persekolahan-2027/).
+Ringkasan pantas: cuti umum pertama 2027 ialah **1 Januari (Jumaat)** di negeri yang menyambut Tahun Baharu, diikuti **Israk dan Mikraj pada 6 Januari** di Kedah, Negeri Sembilan, Perlis dan Terengganu. Untuk tarikh buka sekolah, cuti penggal dan minggu persekolahan, lihat [Takwim Sekolah 2027](/takwim-persekolahan-2027/).
 
 {{< bahan slug="takwim-2027" segmen="ibubapa" tajuk="Takwim Sekolah 2027 (PDF boleh cetak)" teks="Satu muka surat A4 untuk Kumpulan A dan satu untuk Kumpulan B. Semua cuti penggal, cuti tambahan KPM dan cuti umum ditanda. Percuma, dihantar ke e-mel anda." >}}
 
-## Cuti Penggal 2027
+## Cuti Umum Persekutuan 2027 (Semua Negeri)
 
-| Cuti | Kumpulan A (Kedah, Kelantan, Terengganu) | Kumpulan B (negeri lain) |
-|---|---|---|
-| Cuti Penggal 1 | 5 – 13 Mac | 6 – 14 Mac |
-| Cuti Pertengahan Tahun | 21 Mei – 5 Jun | 22 Mei – 6 Jun |
-| Cuti Penggal 2 | 27 Ogos – 4 Sep | 28 Ogos – 5 Sep |
-| Cuti Akhir Persekolahan | 3 – 31 Dis | 4 – 31 Dis |
+Cuti di bawah terpakai di seluruh negara, kecuali yang dinyatakan. Lajur terakhir menunjukkan kesan pada sekolah bagi Kumpulan A (Kedah, Kelantan, Terengganu; bersekolah Ahad hingga Khamis) dan Kumpulan B (negeri lain; Isnin hingga Jumaat).
 
-Sesi 2027 bermula pada **4 Januari 2027** untuk semua negeri. Sesi 2028 bermula serentak pada **3 Januari 2028**.
+| Tarikh | Cuti umum | Negeri | Kesan pada sekolah |
+|---|---|---|---|
+| 6 Feb (Sabtu) | Tahun Baharu Cina | Semua | Dalam cuti Tahun Baharu Cina |
+| 7 Feb (Ahad) | Tahun Baharu Cina (hari kedua) | Semua (cuti negeri bagi Kelantan dan Terengganu) | Dalam cuti Tahun Baharu Cina |
+| 10 – 11 Mac (Rabu – Khamis) | Hari Raya Puasa* | Semua | Dalam Cuti Penggal 1 |
+| 1 Mei (Sabtu) | Hari Pekerja | Semua | Hujung minggu |
+| 17 Mei (Isnin) | Hari Raya Qurban* | Semua | Dalam cuti panjang Mei–Jun |
+| 20 Mei (Khamis) | Hari Wesak | Semua | Dalam cuti panjang Mei–Jun |
+| 6 Jun (Ahad) | Awal Muharam | Semua | Dalam cuti panjang Mei–Jun |
+| 7 Jun (Isnin) | Hari Keputeraan YDP Agong | Semua | Dalam cuti panjang Mei–Jun |
+| 15 Ogos (Ahad) | Maulidur Rasul | Semua | **Sekolah cuti** (A); hujung minggu (B) |
+| 31 Ogos (Selasa) | Hari Kebangsaan | Semua | Dalam Cuti Penggal 2 |
+| 16 Sep (Khamis) | Hari Malaysia | Semua | **Sekolah cuti** |
+| 28 Okt (Khamis) | Hari Deepavali* | Semua kecuali Sarawak | **Sekolah cuti** |
+| 25 Dis (Sabtu) | Hari Krismas | Semua | Dalam Cuti Akhir Persekolahan |
 
-## Cuti Panjang 2027: Bila Murid Tidak ke Sekolah
-
-Apabila cuti perayaan, cuti tambahan KPM, cuti umum dan hujung minggu digabungkan, ada lima tempoh cuti panjang pada 2027. Jadual ini menunjukkan hari pertama murid tidak ke sekolah hingga hari terakhir sebelum kembali.
-
-| Perayaan | Kumpulan A | Kumpulan B |
-|---|---|---|
-| Tahun Baharu Cina (6–7 Feb) | 5 – 13 Feb; kembali Ahad, 14 Feb | 5 – 14 Feb\*; kembali Isnin, 15 Feb |
-| Hari Raya Puasa (10–11 Mac) | 5 – 14 Mac; kembali Isnin, 15 Mac | 6 – 14 Mac; kembali Isnin, 15 Mac |
-| Hari Raya Qurban, Wesak dan cuti pertengahan tahun | 14 Mei – 7 Jun; kembali Selasa, 8 Jun | 15 Mei – 7 Jun; kembali Selasa, 8 Jun\* |
-| Hari Deepavali (28 Okt) | 27 – 30 Okt; kembali Ahad, 31 Okt | 27 – 31 Okt; kembali Isnin, 1 Nov (Sarawak: 28 Okt sahaja) |
-| Cuti akhir tahun | 3 – 31 Dis | 4 – 31 Dis |
-
-\*Lihat bahagian [tarikh yang perlu dipantau](#tarikh-yang-perlu-dipantau). Terengganu bercuti lebih awal pada Mac kerana 4 Mac ialah Hari Ulang Tahun Pertabalan Sultan Terengganu.
-
-**Mengapa 8 Februari penting untuk Kumpulan B:** cuti tambahan KPM untuk Kumpulan B ialah 5 Februari dan 9 hingga 12 Februari, tanpa 8 Februari. Ini kerana Tahun Baharu Cina hari kedua jatuh pada hari Ahad (7 Februari), jadi 8 Februari dijangka menjadi cuti ganti. Di Johor, 8 Februari juga cuti umum negeri (Awal Ramadan). Hasilnya, murid Kumpulan B bercuti seminggu penuh.
-
-{{< produk url="https://kedai.pendidikan360.my/p/planner-guru-2027" kempen="cuti-sekolah-2027" tajuk="Planner Guru 2027: semua cuti ini sudah ditanda" teks="PDF A4 70 muka surat, edisi Kumpulan A dan B. Cuti penggal, cuti tambahan KPM, cuti umum dan cuti negeri sudah ditanda pada setiap halaman." harga="RM19" imej="https://kedai.pendidikan360.my/api/public/products/bf104372-5c5d-482c-a18d-33b0c1dbeba0/image" butang="Lihat Planner Guru 2027" >}}
-Kalendar setahun dan 12 kalendar bulanan berwarna
-Perancangan Tahunan Minggu 1–44 dengan hari mengajar setiap minggu
-44 halaman mingguan bertarikh dan rekod PBD TP1–TP6
-{{< /produk >}}
-
-## Cuti Perayaan 2027: Raya, Deepavali dan Tahun Baharu Cina
-
-Tarikh di bawah menggabungkan cuti umum, **cuti tambahan perayaan KPM** dan hujung minggu. Cuti tambahan KPM tidak perlu diganti pada hari Sabtu.
-
-### Cuti Tahun Baharu Cina 2027
-
-- **Tarikh perayaan:** 6–7 Februari (Sabtu–Ahad)
-- **Cuti tambahan KPM:** Kumpulan A 9–11 Feb (tambah 8 Feb untuk Kelantan dan Terengganu); Kumpulan B 5 dan 9–12 Feb
-- **Murid bercuti:** Kumpulan A 5–13 Feb; Kumpulan B 5–14 Feb
-- **Kembali ke sekolah:** Kumpulan A Ahad, 14 Feb; Kumpulan B Isnin, 15 Feb
-
-### Cuti Hari Raya Puasa 2027
-
-- **Tarikh perayaan:** 10–11 Mac (Rabu–Khamis), tertakluk kepada rukyah
-- **Jatuh dalam Cuti Penggal 1:** Kumpulan A 5–13 Mac; Kumpulan B 6–14 Mac
-- **Cuti tambahan KPM:** 14 Mac untuk Kumpulan A sahaja; tiada untuk Kumpulan B
-- **Kembali ke sekolah:** kedua-dua kumpulan pada Isnin, 15 Mac
-
-### Cuti Hari Raya Haji (Korban) 2027
-
-- **Tarikh perayaan:** 17 Mei (Isnin); hari kedua (18 Mei) cuti umum di Kedah, Kelantan, Perlis dan Terengganu
-- **Cuti tambahan KPM:** Kumpulan A 16 dan 19 Mei (tambah 18 Mei untuk Kedah); Kumpulan B 18–19 Mei
-- **Bersambung dengan Hari Wesak (20 Mei) dan Cuti Pertengahan Tahun**, jadi murid bercuti hampir sebulan: Kumpulan A 14 Mei – 7 Jun; Kumpulan B 15 Mei – 7 Jun
-- **Kembali ke sekolah:** Selasa, 8 Jun (Kumpulan B mungkin Rabu, 9 Jun jika ada cuti ganti Awal Muharam)
-
-### Cuti Deepavali 2027
-
-- **Tarikh perayaan:** 28 Oktober (Khamis); bukan cuti umum di Sarawak
-- **Cuti tambahan KPM:** Kumpulan A 27 Okt; Kumpulan B 27 dan 29 Okt (Sarawak: 28 Okt sahaja)
-- **Murid bercuti:** Kumpulan A 27–30 Okt; Kumpulan B 27–31 Okt
-- **Kembali ke sekolah:** Kumpulan A Ahad, 31 Okt; Kumpulan B Isnin, 1 Nov
-
-Tarikh Hari Raya Puasa, Hari Raya Haji dan Deepavali ditanda "tertakluk kepada perubahan" dalam jadual JPM. Lihat [tarikh yang perlu dipantau](#tarikh-yang-perlu-dipantau).
+\* Tertakluk kepada perubahan dalam jadual JPM. Hari Raya Qurban hari kedua (18 Mei) dan cuti negeri lain disenaraikan mengikut negeri di bawah. Kesan cuti ganti, seperti 16 Ogos bagi Maulidur Rasul, ada dalam [Tarikh yang Perlu Dipantau](#tarikh-yang-perlu-dipantau).
 
 ## Cuti Umum Negeri 2027 Mengikut Negeri
 
-Jadual di bawah menyenaraikan cuti umum **negeri** sahaja, bersama kesannya pada sekolah. Cuti umum persekutuan seperti Hari Raya Qurban (17 Mei), Hari Wesak (20 Mei), Hari Keputeraan YDP Agong (7 Jun), Hari Malaysia (16 September) dan Hari Deepavali (28 Oktober, kecuali Sarawak) terpakai di semua negeri dan disenaraikan dalam [Takwim Sekolah 2027](/takwim-persekolahan-2027/#cuti-umum-yang-jatuh-pada-hari-persekolahan).
+Jadual di bawah menyenaraikan cuti umum **negeri** sahaja, bersama kesannya pada sekolah. Cuti persekutuan yang terpakai di semua negeri ada dalam [jadual di atas](#cuti-umum-persekutuan-2027-semua-negeri).
 
 Maksud lajur "Kesan pada sekolah":
 
@@ -278,6 +233,77 @@ Maksud lajur "Kesan pada sekolah":
 
 *2 cuti umum negeri jatuh pada hari persekolahan.*
 
+## Cuti Sekolah 2027: Cuti Penggal dan Cuti Perayaan
+
+Bahagian ini meringkaskan cuti sekolah 2027 untuk rujukan. Jadual penuh, termasuk minggu persekolahan dan tarikh sebenar kembali ke sekolah, ada dalam [Takwim Sekolah 2027](/takwim-persekolahan-2027/).
+
+### Cuti Penggal 2027
+
+| Cuti | Kumpulan A (Kedah, Kelantan, Terengganu) | Kumpulan B (negeri lain) |
+|---|---|---|
+| Cuti Penggal 1 | 5 – 13 Mac | 6 – 14 Mac |
+| Cuti Pertengahan Tahun | 21 Mei – 5 Jun | 22 Mei – 6 Jun |
+| Cuti Penggal 2 | 27 Ogos – 4 Sep | 28 Ogos – 5 Sep |
+| Cuti Akhir Persekolahan | 3 – 31 Dis | 4 – 31 Dis |
+
+Sesi 2027 bermula pada **4 Januari 2027** untuk semua negeri. Sesi 2028 bermula serentak pada **3 Januari 2028**.
+
+### Cuti Panjang 2027: Bila Murid Tidak ke Sekolah
+
+Apabila cuti perayaan, cuti tambahan KPM, cuti umum dan hujung minggu digabungkan, ada lima tempoh cuti panjang pada 2027. Jadual ini menunjukkan hari pertama murid tidak ke sekolah hingga hari terakhir sebelum kembali.
+
+| Perayaan | Kumpulan A | Kumpulan B |
+|---|---|---|
+| Tahun Baharu Cina (6–7 Feb) | 5 – 13 Feb; kembali Ahad, 14 Feb | 5 – 14 Feb\*; kembali Isnin, 15 Feb |
+| Hari Raya Puasa (10–11 Mac) | 5 – 14 Mac; kembali Isnin, 15 Mac | 6 – 14 Mac; kembali Isnin, 15 Mac |
+| Hari Raya Qurban, Wesak dan cuti pertengahan tahun | 14 Mei – 7 Jun; kembali Selasa, 8 Jun | 15 Mei – 7 Jun; kembali Selasa, 8 Jun\* |
+| Hari Deepavali (28 Okt) | 27 – 30 Okt; kembali Ahad, 31 Okt | 27 – 31 Okt; kembali Isnin, 1 Nov (Sarawak: 28 Okt sahaja) |
+| Cuti akhir tahun | 3 – 31 Dis | 4 – 31 Dis |
+
+\*Lihat bahagian [tarikh yang perlu dipantau](#tarikh-yang-perlu-dipantau). Terengganu bercuti lebih awal pada Mac kerana 4 Mac ialah Hari Ulang Tahun Pertabalan Sultan Terengganu.
+
+**Mengapa 8 Februari penting untuk Kumpulan B:** cuti tambahan KPM untuk Kumpulan B ialah 5 Februari dan 9 hingga 12 Februari, tanpa 8 Februari. Ini kerana Tahun Baharu Cina hari kedua jatuh pada hari Ahad (7 Februari), jadi 8 Februari dijangka menjadi cuti ganti. Di Johor, 8 Februari juga cuti umum negeri (Awal Ramadan). Hasilnya, murid Kumpulan B bercuti seminggu penuh.
+
+{{< produk url="https://kedai.pendidikan360.my/p/planner-guru-2027" kempen="cuti-sekolah-2027" tajuk="Planner Guru 2027: semua cuti ini sudah ditanda" teks="PDF A4 70 muka surat, edisi Kumpulan A dan B. Cuti penggal, cuti tambahan KPM, cuti umum dan cuti negeri sudah ditanda pada setiap halaman." harga="RM19" imej="https://kedai.pendidikan360.my/api/public/products/bf104372-5c5d-482c-a18d-33b0c1dbeba0/image" butang="Lihat Planner Guru 2027" >}}
+Kalendar setahun dan 12 kalendar bulanan berwarna
+Perancangan Tahunan Minggu 1–44 dengan hari mengajar setiap minggu
+44 halaman mingguan bertarikh dan rekod PBD TP1–TP6
+{{< /produk >}}
+
+### Cuti Perayaan 2027: Raya, Deepavali dan Tahun Baharu Cina
+
+Tarikh di bawah menggabungkan cuti umum, **cuti tambahan perayaan KPM** dan hujung minggu. Cuti tambahan KPM tidak perlu diganti pada hari Sabtu.
+
+#### Cuti Tahun Baharu Cina 2027
+
+- **Tarikh perayaan:** 6–7 Februari (Sabtu–Ahad)
+- **Cuti tambahan KPM:** Kumpulan A 9–11 Feb (tambah 8 Feb untuk Kelantan dan Terengganu); Kumpulan B 5 dan 9–12 Feb
+- **Murid bercuti:** Kumpulan A 5–13 Feb; Kumpulan B 5–14 Feb
+- **Kembali ke sekolah:** Kumpulan A Ahad, 14 Feb; Kumpulan B Isnin, 15 Feb
+
+#### Cuti Hari Raya Puasa 2027
+
+- **Tarikh perayaan:** 10–11 Mac (Rabu–Khamis), tertakluk kepada rukyah
+- **Jatuh dalam Cuti Penggal 1:** Kumpulan A 5–13 Mac; Kumpulan B 6–14 Mac
+- **Cuti tambahan KPM:** 14 Mac untuk Kumpulan A sahaja; tiada untuk Kumpulan B
+- **Kembali ke sekolah:** kedua-dua kumpulan pada Isnin, 15 Mac
+
+#### Cuti Hari Raya Haji (Korban) 2027
+
+- **Tarikh perayaan:** 17 Mei (Isnin); hari kedua (18 Mei) cuti umum di Kedah, Kelantan, Perlis dan Terengganu
+- **Cuti tambahan KPM:** Kumpulan A 16 dan 19 Mei (tambah 18 Mei untuk Kedah); Kumpulan B 18–19 Mei
+- **Bersambung dengan Hari Wesak (20 Mei) dan Cuti Pertengahan Tahun**, jadi murid bercuti hampir sebulan: Kumpulan A 14 Mei – 7 Jun; Kumpulan B 15 Mei – 7 Jun
+- **Kembali ke sekolah:** Selasa, 8 Jun (Kumpulan B mungkin Rabu, 9 Jun jika ada cuti ganti Awal Muharam)
+
+#### Cuti Deepavali 2027
+
+- **Tarikh perayaan:** 28 Oktober (Khamis); bukan cuti umum di Sarawak
+- **Cuti tambahan KPM:** Kumpulan A 27 Okt; Kumpulan B 27 dan 29 Okt (Sarawak: 28 Okt sahaja)
+- **Murid bercuti:** Kumpulan A 27–30 Okt; Kumpulan B 27–31 Okt
+- **Kembali ke sekolah:** Kumpulan A Ahad, 31 Okt; Kumpulan B Isnin, 1 Nov
+
+Tarikh Hari Raya Puasa, Hari Raya Haji dan Deepavali ditanda "tertakluk kepada perubahan" dalam jadual JPM. Lihat [tarikh yang perlu dipantau](#tarikh-yang-perlu-dipantau).
+
 ## Tarikh yang Perlu Dipantau
 
 Beberapa tarikh 2027 masih boleh berubah. Semak semula menjelang tarikh tersebut.
@@ -291,6 +317,14 @@ Beberapa tarikh 2027 masih boleh berubah. Semak semula menjelang tarikh tersebut
 3. **Cuti peristiwa.** Sekolah juga boleh mengambil cuti peristiwa, yang berbeza bagi setiap sekolah. Semak takwim sekolah anak anda.
 
 ## Soalan Lazim
+
+### Berapa hari cuti umum 2027?
+
+Menurut jadual JPM, terdapat **15 hari kelepasan am persekutuan** pada 2027. Jumlah keseluruhan bagi setiap negeri lebih tinggi kerana ditambah cuti umum negeri, yang berbeza mengikut negeri seperti dalam senarai di atas.
+
+### Bila cuti umum pertama 2027?
+
+Jumaat, 1 Januari 2027 (Tahun Baharu), di negeri yang menyambutnya, iaitu semua negeri kecuali Johor, Kedah, Kelantan, Perlis dan Terengganu. Di Kedah, Perlis, Negeri Sembilan dan Terengganu, Israk dan Mikraj pada Rabu, 6 Januari 2027 juga cuti umum.
 
 ### Bila cuti sekolah pertama 2027?
 
@@ -328,4 +362,5 @@ Berdasarkan jadual JPM, Terengganu (6 hari) dan Kelantan (5 hari) mempunyai pali
 
 1. Jabatan Perdana Menteri. *Jadual Hari Kelepasan Am Persekutuan dan Negeri 2027*. [kabinet.gov.my](https://www.kabinet.gov.my/storage/2026/08/HKA_2027.pdf)
 2. Kementerian Pendidikan Malaysia. *Kalendar Akademik Tahun 2027*. [moe.gov.my](https://www.moe.gov.my/storage/files/shares/Takwim/Takwim%20Persekolahan/Kalendar%20Akademik%20Tahun%202027.pdf)
-3. Pendidikan360. [Takwim Sekolah 2027: Tarikh Cuti Kumpulan A & B](/takwim-persekolahan-2027/)
+3. Human Resources Online. [Malaysia's 2027 public holidays: Full list of federal and state holidays](https://www.humanresourcesonline.net/malaysia-s-2027-public-holidays-full-list-of-federal-and-state-holidays)
+4. Pendidikan360. [Takwim Sekolah 2027: Tarikh Cuti Kumpulan A & B](/takwim-persekolahan-2027/)
