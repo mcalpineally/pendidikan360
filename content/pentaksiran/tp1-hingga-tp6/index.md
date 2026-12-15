@@ -162,7 +162,7 @@ TP6 ialah tahap tertinggi: murid menggunakan pengetahuan dalam situasi baharu se
 Tidak. PBD tidak mempunyai "lulus" atau "gagal". TP2 bermaksud anak sudah faham tetapi belum boleh mengaplikasikan kemahiran itu sendiri, jadi dia memerlukan bimbingan tambahan.
 
 **TP4, TP5 atau TP6 berapa markah?**
-Tiada. TP1 hingga TP6 **tidak mempunyai markah atau peratus yang setara**, dan KPM tidak menetapkan jadual penukaran. TP menerangkan kualiti penguasaan, contohnya TP5 bermaksud murid boleh mengaplikasikan kemahiran dalam situasi baharu secara konsisten. Markah dan gred hanya digunakan dalam UASA; lihat julatnya dalam [Gred UASA 2026](/gred-uasa/). Jika anda melihat jadual "TP ke markah" di media sosial, ia bukan rujukan rasmi.
+Tiada. TP1 hingga TP6 **tidak mempunyai markah atau peratus yang setara**, dan KPM tidak menetapkan jadual penukaran. TP menerangkan kualiti penguasaan, contohnya TP5 bermaksud murid boleh mengaplikasikan kemahiran dalam situasi baharu secara konsisten. Markah dan gred hanya digunakan dalam UASA; lihat julatnya dalam [Gred UASA 2026](/gred-uasa/). Jika anda melihat jadual "TP ke markah" di media sosial, ia bukan rujukan rasmi. Jika anak mendapat markah UASA yang tinggi tetapi TP lebih rendah, baca [sebabnya di sini](/markah-uasa-tinggi-tp-rendah/).
 
 **Berapa kali laporan PBD dikeluarkan?**
 Sekurang-kurangnya dua kali setahun, biasanya pada pertengahan dan akhir tahun.

@@ -99,6 +99,8 @@ Dalam laporan itu, ibu bapa akan melihat dua jenis maklumat yang berbeza:
 
 Tiada jadual rasmi yang menukar gred UASA kepada TP. Murid boleh mendapat gred B dalam UASA tetapi TP5 dalam PBD, atau sebaliknya, kerana kedua-duanya mengukur perkara yang berlainan. Maksud setiap TP diterangkan dalam [TP1 hingga TP6](/tp1-hingga-tp6/).
 
+Anak dapat markah tinggi tetapi TP lebih rendah? Lihat [Markah UASA Tinggi tapi TP Rendah: Ini Sebabnya](/markah-uasa-tinggi-tp-rendah/).
+
 Skala gred yang sama turut digunakan untuk [Matriks Pembelajaran Tahun 4](/matriks-pembelajaran-tahun-4/) mulai 2026.
 
 ---
