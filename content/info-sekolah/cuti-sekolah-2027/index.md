@@ -1,12 +1,12 @@
 ---
 title: "Cuti Umum 2027 Mengikut Negeri: Senarai Penuh dan Kesan pada Cuti Sekolah"
 date: 2026-10-16
-lastmod: 2026-12-10
+lastmod: 2026-12-18
 url: "/cuti-sekolah-2027/"
 draft: false
 categories: ["Info Sekolah"]
 tags: ["Cuti Umum 2027", "Hari Kelepasan Am 2027", "Cuti Sekolah 2027", "Cuti Perayaan KPM 2027", "Cuti Deepavali 2027", "Cuti Umum 2027", "Cuti Umum Negeri 2027", "Kumpulan A", "Kumpulan B", "Takwim Sekolah 2027", "Cuti Tambahan KPM"]
-description: "Senarai cuti umum 2027 mengikut negeri: cuti persekutuan dan cuti negeri dengan tarikh dan hari, serta sama ada sekolah ditutup (Kumpulan A & B). Berdasarkan jadual JPM dan KPM."
+description: "Senarai cuti umum 2027 mengikut negeri, dan negeri mana cuti bagi setiap perayaan: Israk Mikraj (6 Jan), Thaipusam, Nuzul Al-Quran dan lain-lain, serta sama ada sekolah ditutup. Berdasarkan jadual JPM dan KPM."
 ShowToc: true
 TocOpen: false
 cover:
@@ -43,6 +43,26 @@ Cuti di bawah terpakai di seluruh negara, kecuali yang dinyatakan. Lajur terakhi
 | 25 Dis (Sabtu) | Hari Krismas | Semua | Dalam Cuti Akhir Persekolahan |
 
 \* Tertakluk kepada perubahan dalam jadual JPM. Hari Raya Qurban hari kedua (18 Mei) dan cuti negeri lain disenaraikan mengikut negeri di bawah. Kesan cuti ganti, seperti 16 Ogos bagi Maulidur Rasul, ada dalam [Tarikh yang Perlu Dipantau](#tarikh-yang-perlu-dipantau).
+
+## Cuti Perayaan 2027: Negeri Mana Cuti?
+
+Sesetengah perayaan hanya cuti umum di negeri tertentu. Jadual di bawah meringkaskan negeri yang bercuti bagi setiap perayaan, berdasarkan jadual cuti negeri dalam artikel ini.
+
+| Perayaan | Tarikh 2027 | Negeri yang cuti | Sekolah ditutup? |
+|---|---|---|---|
+| **Israk dan Mikraj** | **Rabu, 6 Januari** | Kedah, Negeri Sembilan, Perlis, Terengganu | **Ya**, di keempat-empat negeri |
+| Hari Thaipusam | Jumaat, 22 Januari | Johor, Negeri Sembilan, Perak, Pulau Pinang, Selangor, WP Kuala Lumpur dan Putrajaya | **Ya**, di negeri tersebut |
+| Awal Ramadan | Isnin, 8 Februari | Johor, Kedah | **Ya**, di kedua-dua negeri |
+| Hari Nuzul Al-Quran | Rabu, 24 Februari | Kelantan, Pahang, Perak, Perlis, Pulau Pinang, Selangor, Terengganu, WP Kuala Lumpur dan Putrajaya, WP Labuan | **Ya**, di negeri tersebut |
+| Good Friday | Jumaat, 26 Mac | Sabah, Sarawak | **Ya**, di kedua-dua negeri |
+| Hari Arafah | Ahad, 16 Mei | Kelantan, Terengganu | Tidak (sudah cuti tambahan KPM) |
+| Hari Raya Qurban (hari kedua) | Selasa, 18 Mei | Kedah, Kelantan, Perlis, Terengganu | Kelantan dan Terengganu: ya; Kedah dan Perlis: sudah cuti tambahan KPM |
+| Awal Muharam | Ahad, 6 Jun | **Semua negeri** (cuti persekutuan) | Tidak (dalam cuti panjang Mei–Jun) |
+| Israk dan Mikraj (kali kedua) | Ahad, 26 Disember | Kedah, Negeri Sembilan, Perlis, Terengganu | Tidak (dalam Cuti Akhir Persekolahan) |
+
+**Negeri yang tidak bercuti Israk dan Mikraj pada 6 Januari 2027:** Johor, Kelantan, Melaka, Pahang, Perak, Pulau Pinang, Sabah, Sarawak, Selangor, WP Kuala Lumpur, Putrajaya dan Labuan. Sekolah di negeri ini dibuka seperti biasa.
+
+Tarikh perayaan Islam tertakluk kepada perubahan mengikut pengumuman rasmi. Butiran setiap negeri ada dalam [senarai cuti umum negeri](#cuti-umum-negeri-2027-mengikut-negeri) di bawah.
 
 ## Cuti Umum Negeri 2027 Mengikut Negeri
 
@@ -337,6 +357,26 @@ Sarawak dalam Kumpulan B. Cuti penggalnya sama dengan negeri Kumpulan B lain. Cu
 ### Bila cuti sekolah 2027 di Kedah?
 
 Kedah dalam Kumpulan A, dengan hujung minggu Jumaat dan Sabtu. Selain cuti penggal, sekolah di Kedah bercuti pada Israk dan Mikraj (6 Januari), Awal Ramadan (8 Februari) dan Hari Keputeraan Sultan Kedah (20 Jun).
+
+### Israk dan Mikraj 2027 negeri mana cuti?
+
+Kedah, Negeri Sembilan, Perlis dan Terengganu. Israk dan Mikraj jatuh pada Rabu, 6 Januari 2027, dan sekolah di keempat-empat negeri ini ditutup pada hari itu. Negeri lain, termasuk Selangor, Perak, Johor, Kelantan dan Kuala Lumpur, tidak bercuti.
+
+### Adakah Selangor cuti Israk dan Mikraj 2027?
+
+Tidak. Israk dan Mikraj bukan cuti umum di Selangor, jadi sekolah di Selangor dibuka seperti biasa pada 6 Januari 2027. Perkara yang sama bagi Perak, Johor dan Kuala Lumpur.
+
+### Thaipusam 2027 negeri mana cuti?
+
+Johor, Negeri Sembilan, Perak, Pulau Pinang, Selangor, serta WP Kuala Lumpur dan Putrajaya. Thaipusam jatuh pada Jumaat, 22 Januari 2027, iaitu hari persekolahan bagi negeri Kumpulan B, jadi sekolah di negeri tersebut ditutup.
+
+### Nuzul Al-Quran 2027 negeri mana cuti?
+
+Kelantan, Pahang, Perak, Perlis, Pulau Pinang, Selangor, Terengganu, WP Kuala Lumpur dan Putrajaya, serta WP Labuan. Nuzul Al-Quran jatuh pada Rabu, 24 Februari 2027, dan sekolah di negeri tersebut ditutup.
+
+### Awal Muharam 2027 negeri mana cuti?
+
+Semua negeri, kerana Awal Muharam ialah cuti umum persekutuan. Pada 2027 ia jatuh pada Ahad, 6 Jun, dalam cuti panjang pertengahan tahun.
 
 ### Adakah Israk dan Mikraj cuti sekolah 2027?
 
