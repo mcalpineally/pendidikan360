@@ -1,12 +1,12 @@
 ---
-title: "SPM 2026: Jadual Ulangan 8 Kertas (11–18 Januari 2027) dan Persediaan Calon"
+title: "Jadual Ulangan SPM 2026 (11–18 Januari 2027): Tarikh, Masa dan Kod Kertas"
 date: 2026-10-12
-lastmod: 2026-12-10
+lastmod: 2026-12-18
 url: "/persediaan-spm-2026/"
 draft: false
 categories: ["Info Sekolah"]
 tags: ["SPM 2026", "Ulangan SPM 2026", "Kertas SPM Bocor", "Jadual SPM 2026", "Persediaan SPM", "Tips Ulang Kaji SPM", "Ujian Bertutur SPM", "Ulang Kaji Berjarak", "Teknik Belajar"]
-description: "8 kertas SPM 2026 dijadual semula 11–18 Januari 2027 akibat kebocoran soalan: Matematik K2, Sejarah K1, Biologi, Perniagaan K2, Sains dan Fizik K1. Jadual penuh dan persediaan calon."
+description: "Jadual ulangan SPM 2026: 8 kertas pada 11–18 Januari 2027, dengan masa, kod kertas dan waktu calon hadir. Matematik K2 bermula 8.15 pagi, 11 Januari. Persediaan calon dan soalan lazim."
 ShowToc: true
 TocOpen: false
 cover:
@@ -30,18 +30,28 @@ Artikel ini menyusun tarikh penting SPM 2026, jadual kertas teras, dan pelan ula
 
 Lembaga Peperiksaan (LP) mengumumkan pada **5 Disember 2026** bahawa lapan kertas SPM 2026 dijadual semula antara **11 hingga 18 Januari 2027**, berikutan insiden kebocoran soalan. KPM sebelum itu telah membuat laporan polis untuk siasatan lanjut. Menurut LP, tarikh ini dipilih supaya peperiksaan dapat diselesaikan seawal yang munasabah tanpa menjejaskan keselamatan dan integritinya.
 
-| Tarikh | Kertas | Status |
-|---|---|---|
-| Isnin, 11 Jan 2027 | Matematik Kertas 2 | Duduki semula |
-| Selasa, 12 Jan 2027 | Sains Kertas 1, Sains Kertas 2, Fizik Kertas 1 | Ditangguhkan (belum diduduki) |
-| Rabu, 13 Jan 2027 | Sejarah Kertas 1, Perniagaan Kertas 2 | Duduki semula |
-| Khamis, 14 Jan 2027 | Tiada peperiksaan (cuti Hari Keputeraan Yang di-Pertuan Besar Negeri Sembilan) | |
-| Isnin, 18 Jan 2027 | Biologi Kertas 1, Biologi Kertas 2 | Duduki semula |
+| Tarikh | Kertas (kod) | Calon hadir | Masa peperiksaan | Status |
+|---|---|---|---|---|
+| Isnin, 11 Jan 2027 | Matematik Kertas 2 (1449/2) | 7.45 pagi | 8.15 – 10.45 pagi | Duduki semula |
+| Selasa, 12 Jan 2027 | Sains Kertas 1 (1511/1) | 7.45 pagi | 8.15 – 9.30 pagi | Ditangguhkan |
+| Selasa, 12 Jan 2027 | Fizik Kertas 1 (4531/1) | 7.45 pagi | 8.15 – 9.30 pagi | Ditangguhkan |
+| Selasa, 12 Jan 2027 | Sains Kertas 2 (1511/2) | 10.00 pagi | 10.30 pagi – 1.00 petang | Ditangguhkan |
+| Rabu, 13 Jan 2027 | Sejarah Kertas 1 (1249/1) | 7.45 pagi | 8.15 – 9.15 pagi | Duduki semula |
+| Rabu, 13 Jan 2027 | Perniagaan Kertas 2 (3766/2) | 10.15 pagi | 10.45 pagi – 1.00 petang | Duduki semula |
+| Khamis, 14 Jan 2027 | Tiada peperiksaan (cuti Hari Keputeraan Yang di-Pertuan Besar Negeri Sembilan) | | | |
+| Isnin, 18 Jan 2027 | Biologi Kertas 1 (4551/1) | 7.45 pagi | 8.15 – 9.30 pagi | Duduki semula |
+| Isnin, 18 Jan 2027 | Biologi Kertas 2 (4551/2) | 10.15 pagi | 10.45 pagi – 1.15 petang | Duduki semula |
 
 **Kertas yang perlu diduduki semula (5):** Matematik K2, Sejarah K1, Perniagaan K2, Biologi K1 dan Biologi K2.
 **Kertas yang ditangguhkan (3):** Sains K1, Sains K2 dan Fizik K1.
 
-Masa setiap kertas dan arahan lanjut akan dimaklumkan melalui sekolah. Rujuk pengumuman rasmi LP dan maklumat daripada pusat peperiksaan anda sebagai pengesahan akhir.
+**Perkara penting untuk calon:**
+
+- **Sains K1 dan Fizik K1 pada masa yang sama** (8.15 pagi, 12 Januari). Calon hanya menduduki kertas yang didaftarkan.
+- **Calon menduduki kertas di pusat peperiksaan asal**, termasuk calon asrama. Pertukaran pusat memerlukan sebab munasabah, dokumen sokongan dan kelulusan Pengarah Peperiksaan terlebih dahulu.
+- Kertas terakhir, Biologi Kertas 2, tamat pada 1.15 tengah hari, 18 Januari 2027.
+
+Masa di atas berdasarkan jadual waktu penjadualan semula Lembaga Peperiksaan seperti dilaporkan oleh Utusan Malaysia dan 24Local. Rujuk slip calon dan arahan pusat peperiksaan anda sebagai pengesahan akhir.
 
 ### Apa calon perlu buat sekarang?
 
@@ -201,7 +211,11 @@ Lima kertas perlu diduduki semula: Matematik Kertas 2, Sejarah Kertas 1, Perniag
 
 ### Bila tarikh ulangan SPM 2026?
 
-Antara 11 hingga 18 Januari 2027: Matematik K2 (11 Jan), Sains K1, Sains K2 dan Fizik K1 (12 Jan), Sejarah K1 dan Perniagaan K2 (13 Jan), serta Biologi K1 dan K2 (18 Jan). Tiada peperiksaan pada 14 Januari.
+Antara 11 hingga 18 Januari 2027: Matematik K2 (11 Jan, 8.15–10.45 pagi), Sains K1 dan Fizik K1 (12 Jan, 8.15–9.30 pagi), Sains K2 (12 Jan, 10.30 pagi–1.00 petang), Sejarah K1 (13 Jan, 8.15–9.15 pagi), Perniagaan K2 (13 Jan, 10.45 pagi–1.00 petang), serta Biologi K1 (18 Jan, 8.15–9.30 pagi) dan Biologi K2 (18 Jan, 10.45 pagi–1.15 petang). Tiada peperiksaan pada 14 Januari.
+
+### Di mana calon menduduki kertas ulangan SPM 2026?
+
+Di pusat peperiksaan asal, termasuk calon asrama. Pertukaran pusat peperiksaan memerlukan sebab yang munasabah, dokumen sokongan dan kelulusan Pengarah Peperiksaan terlebih dahulu.
 
 ### Adakah keputusan SPM 2026 akan lewat?
 
@@ -241,6 +255,8 @@ Enam minggu sebelum kertas bertulis SPM 2026 cukup untuk mengubah keputusan, tet
 
 ## Sumber
 
+- Utusan Malaysia, [Tarikh kertas ulangan SPM kekal Januari 2027](https://www.utusan.com.my/nasional/2026/12/tarikh-kertas-ulangan-spm-kekal-januari-2027/) (Disember 2026)
+- 24Local, [Jadual baharu SPM 2026 bagi lapan kertas pada Januari 2027](https://www.24local.com.my/ms/spm-2026-kertas-ulangan-januari/) (Disember 2026)
 - RTM, [Tarikh buka sekolah 2027 disusun semula](https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/tarikh-buka-sekolah-2027-disusun-semula/) (9 Disember 2026)
 - RTM, [SPM 2026: Lapan kertas peperiksaan dijadual semula 11 hingga 18 Januari 2027](https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/spm-2026-lapan-kertas-peperiksaan-dijadual-semula-11-hingga-18-januari-2027/) (5 Disember 2026)
 - Utusan Melayu Plus, [SPM 2026: Lapan kertas peperiksaan dijadual semula 11 hingga 18 Januari 2027](https://utusanmelayuplus.com/spm-2026-lapan-kertas-peperiksaan-dijadual-semula-11-hingga-18-januari-2027/) (5 Disember 2026)
