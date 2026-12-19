@@ -1,12 +1,12 @@
 ---
-title: "Maksud PBD (Pentaksiran Bilik Darjah): Jadual TP1–TP6 dan Beza PBD dengan UASA"
+title: "Maksud PBD Sekolah (Pentaksiran Bilik Darjah): TP1–TP6 Sekolah Rendah dan Beza dengan UASA"
 date: 2026-10-01
-lastmod: 2026-12-04
+lastmod: 2026-12-19
 url: "/apa-itu-pbd/"
 draft: false
 categories: ["Pentaksiran"]
-tags: ["PBD", "Pentaksiran Bilik Darjah", "Maksud PBD", "Tahap Penguasaan", "UASA", "Matriks Pembelajaran", "Standard Prestasi"]
-description: "Maksud PBD dalam pendidikan: Pentaksiran Bilik Darjah, penilaian guru sepanjang tahun yang dilaporkan dalam TP1–TP6, bukan markah. Lihat jadual deskriptor TP, cara guru melaksanakan PBD, dan beza PBD, UASA serta Matriks Tahun 4."
+tags: ["PBD", "PBD Sekolah Rendah", "Pentaksiran Bilik Darjah", "Maksud PBD", "Tahap Penguasaan", "UASA", "Matriks Pembelajaran", "Standard Prestasi"]
+description: "Maksud PBD di sekolah rendah dan menengah: Pentaksiran Bilik Darjah, penilaian guru sepanjang tahun yang dilaporkan dalam TP1–TP6, bukan markah. Lihat jadual deskriptor TP, cara guru melaksanakan PBD, dan beza PBD, UASA serta Matriks Tahun 4."
 ShowToc: true
 TocOpen: true
 cover:
@@ -16,7 +16,7 @@ cover:
   relative: true
 ---
 
-**Pentaksiran Bilik Darjah (PBD)** ialah pentaksiran yang dijalankan oleh guru secara berterusan semasa pengajaran dan pembelajaran (PdP) untuk mengetahui perkembangan, kemajuan, kebolehan dan penguasaan setiap murid. Keputusannya dilaporkan dalam bentuk **Tahap Penguasaan (TP1 hingga TP6)**, bukan markah atau gred peperiksaan.
+**Pentaksiran Bilik Darjah (PBD)** ialah pentaksiran di sekolah rendah dan menengah yang dijalankan oleh guru secara berterusan semasa pengajaran dan pembelajaran (PdP) untuk mengetahui perkembangan, kemajuan, kebolehan dan penguasaan setiap murid. Keputusannya dilaporkan dalam bentuk **Tahap Penguasaan (TP1 hingga TP6)**, bukan markah atau gred peperiksaan.
 
 Soalan tentang PBD menjadi lebih kerap tahun ini kerana **Matriks Pembelajaran** Tahun 4, yang ditadbir oleh Lembaga Peperiksaan, dijadualkan buat kali pertama pada **6 hingga 8 Oktober 2026** (di Johor, ia ditangguhkan akibat jerebu). Ramai ibu bapa dan guru bertanya: adakah PBD sudah tamat? Adakah UPSR kembali dalam bentuk lain? Jawapan ringkasnya: tidak. PBD diteruskan seperti biasa, dan keputusan Matriks akan digunakan bersama-sama PBD untuk merancang intervensi di Tahun 5 dan 6.
 
@@ -118,6 +118,18 @@ Cadangan TP keseluruhan dan TP terkini dikira automatik
 Ulasan mengikut TP dan mata pelajaran, terus dengan nama murid
 312 ulasan PBD dan 24 cadangan intervensi (PDF)
 {{< /produk >}}
+
+## PBD di Sekolah Rendah dan Menengah: Apa yang Ibu Bapa Terima?
+
+PBD dilaksanakan di semua peringkat, iaitu prasekolah, **sekolah rendah** (KSSR) dan **sekolah menengah** (KSSM). Apa yang ibu bapa terima dalam laporan bergantung pada tahun anak:
+
+| Tahun / tingkatan | Dalam laporan akhir tahun |
+|---|---|
+| **Tahun 1 hingga Tahun 3** | TP PBD bagi setiap mata pelajaran |
+| **Tahun 4 hingga Tahun 6** | TP PBD, serta markah dan [gred UASA](/gred-uasa/). Bagi Tahun 4 pada 2026, turut ada laporan [Matriks Pembelajaran](/matriks-pembelajaran-tahun-4/) |
+| **Tingkatan 1 hingga Tingkatan 3** | TP PBD, serta markah dan gred UASA |
+
+Laporan PBD dikeluarkan pada **pertengahan tahun dan akhir tahun**. Kerana TP dan markah UASA mengukur perkara berbeza, anak boleh mendapat markah tinggi tetapi TP sederhana dalam laporan yang sama. Sebabnya diterangkan dalam [Markah UASA Tinggi tapi TP Rendah?](/markah-uasa-tinggi-tp-rendah/).
 
 ## PBD, UASA dan Matriks Pembelajaran: Apa Bezanya?
 
