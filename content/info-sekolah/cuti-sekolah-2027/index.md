@@ -1,12 +1,12 @@
 ---
-title: "Cuti Umum 2027 Mengikut Negeri: Senarai Penuh dan Kesan pada Cuti Sekolah"
+title: "Cuti Umum 2027 Mengikut Negeri: Negeri Mana Cuti Israk Mikraj, Thaipusam dan Nuzul Al-Quran"
 date: 2026-10-16
-lastmod: 2026-12-18
+lastmod: 2026-12-23
 url: "/cuti-sekolah-2027/"
 draft: false
 categories: ["Info Sekolah"]
 tags: ["Cuti Umum 2027", "Hari Kelepasan Am 2027", "Cuti Sekolah 2027", "Cuti Perayaan KPM 2027", "Cuti Deepavali 2027", "Cuti Umum 2027", "Cuti Umum Negeri 2027", "Kumpulan A", "Kumpulan B", "Takwim Sekolah 2027", "Cuti Tambahan KPM"]
-description: "Senarai cuti umum 2027 mengikut negeri, dan negeri mana cuti bagi setiap perayaan: Israk Mikraj (6 Jan), Thaipusam, Nuzul Al-Quran dan lain-lain, serta sama ada sekolah ditutup. Berdasarkan jadual JPM dan KPM."
+description: "Israk Mikraj (Rabu, 6 Januari 2027) cuti di Kedah, Negeri Sembilan, Perlis dan Terengganu sahaja. Semak negeri mana cuti bagi setiap perayaan 2027, senarai cuti umum setiap negeri, dan sama ada sekolah ditutup."
 ShowToc: true
 TocOpen: false
 cover:
