@@ -1,7 +1,7 @@
 ---
 title: "Cuti Umum 2027 Mengikut Negeri: Negeri Mana Cuti Israk Mikraj, Thaipusam dan Nuzul Al-Quran"
 date: 2026-10-16
-lastmod: 2026-12-23
+lastmod: 2026-12-24
 url: "/cuti-sekolah-2027/"
 draft: false
 categories: ["Info Sekolah"]
@@ -362,9 +362,20 @@ Kedah dalam Kumpulan A, dengan hujung minggu Jumaat dan Sabtu. Selain cuti pengg
 
 Kedah, Negeri Sembilan, Perlis dan Terengganu. Israk dan Mikraj jatuh pada Rabu, 6 Januari 2027, dan sekolah di keempat-empat negeri ini ditutup pada hari itu. Negeri lain, termasuk Selangor, Perak, Johor, Kelantan dan Kuala Lumpur, tidak bercuti.
 
-### Adakah Selangor cuti Israk dan Mikraj 2027?
+### Adakah KL, Selangor dan Perak cuti Israk dan Mikraj 2027?
 
-Tidak. Israk dan Mikraj bukan cuti umum di Selangor, jadi sekolah di Selangor dibuka seperti biasa pada 6 Januari 2027. Perkara yang sama bagi Perak, Johor dan Kuala Lumpur.
+Tidak. Israk dan Mikraj bukan cuti umum di **WP Kuala Lumpur, Putrajaya, Selangor atau Perak**, jadi sekolah di kawasan ini dibuka seperti biasa pada Rabu, 6 Januari 2027. Perkara yang sama bagi Johor, Kelantan, Melaka, Pahang, Pulau Pinang, Sabah, Sarawak dan Labuan.
+
+Hanya empat negeri yang bercuti: **Kedah, Negeri Sembilan, Perlis dan Terengganu**.
+
+| Negeri / wilayah | Cuti Israk dan Mikraj, 6 Januari 2027? |
+|---|---|
+| Kedah, Negeri Sembilan, Perlis, Terengganu | **Ya**, sekolah ditutup |
+| WP Kuala Lumpur dan Putrajaya | Tidak |
+| Selangor | Tidak |
+| Perak | Tidak |
+| Johor, Kelantan, Melaka, Pahang, Pulau Pinang | Tidak |
+| Sabah, Sarawak, Labuan | Tidak |
 
 ### Thaipusam 2027 negeri mana cuti?
 
